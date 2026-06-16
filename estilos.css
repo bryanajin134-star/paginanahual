@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(228, 247, 123);
+}
+body.arte{
+    background-color: rgb(80, 18, 3)
+}
+body.tem{
+    background-color: rgb(247, 153, 77);
+}
+body.tra{
+    background-color: blueviolet;
+}
+body.ubi{
+    background-color: rgb(161, 75, 4);
+}
+body.vid{
+    background-color: rgb(253, 57, 43);
+}
+.accordion-button{
+    background-color: rgb(250, 64, 40);
+    color: black;
+}
+.accordion-button:not(.collapsed){
+    background-color: rgb(255, 196, 0);
+    color: black;
+}
+.accordion-body{
+    background-color: black;
+    color: cornsilk;
+}
+.card-body{
+    background-color: rgb(201, 243, 124);
+}
+.card-body1{
+    background-color: rgb(252, 130, 17);
+}
+form{
+    background-color: rgb(217, 245, 57);
+}
+.offcanvas-body{
+    background-color: blanchedalmond;
+}
+.dropdown-menu{
+    background-color: rgb(250, 222, 181);
+}

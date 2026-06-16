@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Tradicionales</title>
+</head>
+<body class=" tra">
+  <!--CÓDIGO DE LA BARRA DE NAVEGACIÓN-->
+   <nav class="navbar bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">CAFETERÍA NAHUAL</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menú</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ubicacion.html">Ubicación</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="videos.html">Videos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="artesanal.html">Café Artesanal</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Platillos
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="tradicionales.html">Tradicionales </a></li>
+              <li><a class="dropdown-item" href="temporada.html"> De temporada</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="BUSCAR" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">BUSCAR</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</nav>
+<br>
+<br>
+<!--CÓDIGO DE LOS BANNERS-->
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="banners/presentacion.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="banners/2.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="banners/3.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="banners/4.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="banners/5.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>
+<br>
+<!--CÓDIGO DE LAS TARJETAS-->
+<div class="card-group p-5">
+  <div class="card">
+    <img src="banners/t.4.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">DESAYUNOS Y BOCADILLOS</h5>
+      <p class="card-text">Amamos el café, pero sabemos que la experiencia está completa cuando se acompaña con algo delicioso. Desde los desayunos clásicos y reconfortantes que te hacen sentir como en casa, hasta bocadillos gourmet diseñados para morder la felicidad en cada capa, aquí cada receta se prepara al momento y con el corazón.</p>
+    </div>
+  </div>
+  <div class="card container">
+    <img src="banners/t.7.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">PLATILLOS TRADICIONALES</h5>
+      <p class="card-text">¿Buscando qué almorzar hoy? Olvídate de cocinar y déjate consentir con nuestros almuerzos completos. Si buscas un clásico que nunca falla, nuestro chaomin calientito y bien servido te espera para demostrarte que el buen sabor y las porciones generosas sí pueden ir de la mano.</p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="banners/t.8.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">HAMBURGUESAS</h5>
+      <p class="card-text">El almuerzo perfecto sí existe y viene entre dos panes. En nuestra barra combinamos la calidez de los almuerzos diarios con una línea de hamburguesas irresistibles, pensadas para los verdaderos amantes del buen comer que buscan carne de verdad, frescura en cada capa y el acompañamiento perfecto para hacer una pausa deliciosa en su rutina.</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+
+</body>
+</html>
